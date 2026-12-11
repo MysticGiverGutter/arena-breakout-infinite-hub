@@ -1,0 +1,16 @@
+{
+  "build": "u62a-28cf31",
+  "stack": [
+    "bash",
+    "typescript",
+    "php",
+    "lua"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 288,
+  "rev": "4jng-4328"
+}
