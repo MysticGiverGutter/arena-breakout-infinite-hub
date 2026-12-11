@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ArenaBreakoutInfiniteHub": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "hhqn-08d4"
+}
