@@ -1,0 +1,17 @@
+[project]
+name = "arena-breakout-infinite-hub"
+version = "0.3.0"
+description = "Sample preset printer for Arena Breakout Infinite"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+arena-breakout-infinite-hub = "arena_breakout_infinite_hub.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# a8xy-23eb
