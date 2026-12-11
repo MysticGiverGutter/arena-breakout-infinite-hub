@@ -1,0 +1,6 @@
+# u62a-28cf31
+vendor/
+node_modules/
+*.log
+*.luac
+# 39ue-2781
